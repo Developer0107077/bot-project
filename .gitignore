@@ -1,0 +1,33 @@
+# ── Muhit o'zgaruvchilari (TOKEN va maxfiy ma'lumotlar) ──────────
+.env
+
+# ── Ma'lumotlar bazasi ────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Python cache fayllar ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual muhit ─────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── IDE sozlamalari ───────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ── OS fayllar ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Log fayllar ───────────────────────────────────────────────────
+*.log
+logs/

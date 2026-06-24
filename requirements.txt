@@ -1,0 +1,4 @@
+aiogram==3.13.1          # Telegram bot framework (async, FSM, Router)
+aiosqlite==0.20.0        # Asinxron SQLite baza bilan ishlash
+apscheduler==3.10.4      # Avtomatik vazifalar (kunlik eslatmalar, ertalabki xabar)
+python-dotenv==1.0.1     # .env fayldan BOT_TOKEN o'qish
